@@ -1,0 +1,11 @@
+repositorio:
+Es la carpeta del proyecto (local en tu PC o remota en la nube)
+ que guarda todo el código y su historial.
+
+ commit:
+ La captura o guardado que registra tus cambios con
+  un mensaje en la línea de tiempo local.
+
+  push:
+  La acción de subir esos guardados locales al repositorio
+   en la nube para compartirlos o respaldarlos.

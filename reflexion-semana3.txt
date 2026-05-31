@@ -1,0 +1,10 @@
+¿Por qué es importante que los proyectos de software mantengan
+ un registro de cambios usando herramientas como Git?
+
+ Básicamente, Git es tu red de seguridad: te da una máquina
+  del tiempo para arreglar cagadas cuando el código se rompe
+   y evita el caos de carpetas tipo "proyecto_final_v2".
+   
+    En equipo es vital porque te permite fusionar el trabajo
+     de todos sin borrarle nada al de al lado y sabiendo
+      exactamente qué cambió cada quién.
